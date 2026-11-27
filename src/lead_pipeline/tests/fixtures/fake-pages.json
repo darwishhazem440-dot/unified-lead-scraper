@@ -1,0 +1,6 @@
+{
+  "http://kedaikopiali.example": "<html><head><title>Kedai Kopi Ali</title></head><body><h1>Kopi sejak 1998</h1><p>Hubungi kami: kopiali@kedaikopiali.example</p><footer>&copy; 2018 Kedai Kopi Ali</footer></body></html>",
+  "https://www.kliniksentosa.example": "<!doctype html><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"></head><body><a href=\"https://wa.me/60323456789\">WhatsApp</a> <a href=\"mailto:hello@kliniksentosa.example\">Email</a><footer>Copyright 2026 Klinik Gigi Sentosa</footer></body></html>",
+  "https://pusattuisyen.example": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><a href='mailto:admin@pusattuisyen.example'>admin</a></body></html>",
+  "https://salonmawar.example": "<html><body><a href=\"https://wa.me/60198765432\">Book on WhatsApp</a> booking@salonmawar.example <small>(c) 2021 Salon Mawar</small></body></html>"
+}

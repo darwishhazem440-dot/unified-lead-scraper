@@ -1,0 +1,14 @@
+[
+  {"company": "Kedai Kopi Ali", "source": "fixture", "source_url": "https://directory.example/kedai-kopi-ali",
+   "website": "http://kedaikopiali.example", "industry": "cafe", "phone": "012-345 6789"},
+  {"company": "Klinik Gigi Sentosa", "source": "fixture", "source_url": "https://directory.example/klinik-gigi-sentosa",
+   "website": "https://www.kliniksentosa.example", "industry": "dental", "phone": "03-2345 6789"},
+  {"company": "Bengkel Auto Jaya", "source": "fixture", "source_url": "https://directory.example/bengkel-auto-jaya",
+   "phone": "011-2345 6789", "industry": "workshop", "signals": ["hiring: Admin Clerk"]},
+  {"company": "KEDAI KOPI ALI SDN BHD", "source": "fixture-2", "source_url": "https://other.example/kopi-ali",
+   "website": "https://www.KedaiKopiAli.example/menu"},
+  {"company": "Pusat Tuisyen Cemerlang", "source": "fixture", "source_url": "https://directory.example/pusat-tuisyen",
+   "website": "https://pusattuisyen.example", "industry": "tuition"},
+  {"company": "Salon Mawar", "source": "fixture", "source_url": "https://directory.example/salon-mawar",
+   "website": "https://salonmawar.example", "industry": "salon"}
+]

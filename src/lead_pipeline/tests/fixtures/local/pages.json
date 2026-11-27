@@ -1,0 +1,190 @@
+{
+ "http://senyum.example/": {
+  "status": 200,
+  "final_url": "http://senyum.example/",
+  "body": "<html><head><title>Klinik Pergigian Senyum</title></head><body><h1>Klinik Pergigian Senyum</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Klinik Pergigian Senyum. Site by info@webstudio.example</footer></body></html>"
+ },
+ "http://senyum.example/hubungi-kami": "<html><head><title>Klinik Pergigian Senyum</title></head><body><h1>Klinik Pergigian Senyum</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Emel: appointments@senyum.example</p><footer>&copy; 2017 Klinik Pergigian Senyum. Site by info@webstudio.example</footer></body></html>",
+ "http://gigiku.example/": {
+  "status": 200,
+  "final_url": "http://gigiku.example/",
+  "body": "<html><head><title>Gigiku Dental Cheras</title></head><body><h1>Gigiku Dental Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email: <a href='mailto:hello@gigiku.example'>hello@gigiku.example</a></p><footer>&copy; 2017 Gigiku Dental Cheras. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://gigiku.example/hubungi-kami": "<html><head><title>Gigiku Dental Cheras</title></head><body><h1>Gigiku Dental Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Gigiku Dental Cheras. Site by info@webstudio.example</footer></body></html>",
+ "https://gigiku.example/": "<html><head><title>Gigiku Dental Cheras</title></head><body><h1>Gigiku Dental Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email: <a href='mailto:hello@gigiku.example'>hello@gigiku.example</a></p><footer>&copy; 2017 Gigiku Dental Cheras. Site by info@webstudio.example</footer></body></html>",
+ "http://mutiara.example/": {
+  "status": 200,
+  "final_url": "http://mutiara.example/",
+  "body": "<html><head><title>Mutiara Dental Surgery</title></head><body><h1>Mutiara Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Mutiara Dental Surgery. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://mutiara.example/hubungi-kami": "<html><head><title>Mutiara Dental Surgery</title></head><body><h1>Mutiara Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Emel: appointments@mutiara.example</p><footer>&copy; 2017 Mutiara Dental Surgery. Site by info@webstudio.example</footer></body></html>",
+ "https://mutiara.example/": "<html><head><title>Mutiara Dental Surgery</title></head><body><h1>Mutiara Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Mutiara Dental Surgery. Site by info@webstudio.example</footer></body></html>",
+ "http://permata.example/": {
+  "status": 200,
+  "final_url": "http://permata.example/",
+  "body": "<html><head><title>Permata Dental Care</title></head><body><h1>Permata Dental Care</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email us: permata.clinic@gmail.com</p><footer>&copy; 2017 Permata Dental Care. Site by info@webstudio.example</footer></body></html>"
+ },
+ "http://permata.example/hubungi-kami": "<html><head><title>Permata Dental Care</title></head><body><h1>Permata Dental Care</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Permata Dental Care. Site by info@webstudio.example</footer></body></html>",
+ "http://cahaya.example/": {
+  "status": 200,
+  "final_url": "http://cahaya.example/",
+  "body": "<html><head><title>Cahaya Dental</title></head><body><h1>Cahaya Dental</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email: <a href='mailto:hello@cahaya.example'>hello@cahaya.example</a></p><footer>&copy; 2017 Cahaya Dental. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://cahaya.example/hubungi-kami": "<html><head><title>Cahaya Dental</title></head><body><h1>Cahaya Dental</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Cahaya Dental. Site by info@webstudio.example</footer></body></html>",
+ "https://cahaya.example/": "<html><head><title>Cahaya Dental</title></head><body><h1>Cahaya Dental</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email: <a href='mailto:hello@cahaya.example'>hello@cahaya.example</a></p><footer>&copy; 2017 Cahaya Dental. Site by info@webstudio.example</footer></body></html>",
+ "http://tulip.example/": {
+  "status": 200,
+  "final_url": "http://tulip.example/",
+  "body": "<html><head><title>Tulip Dental Studio</title></head><body><h1>Tulip Dental Studio</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Tulip Dental Studio. Site by info@webstudio.example</footer></body></html>"
+ },
+ "http://tulip.example/hubungi-kami": "<html><head><title>Tulip Dental Studio</title></head><body><h1>Tulip Dental Studio</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Emel: appointments@tulip.example</p><footer>&copy; 2017 Tulip Dental Studio. Site by info@webstudio.example</footer></body></html>",
+ "https://orkid.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Orkid Dental Clinic</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Orkid Dental Clinic</footer></body></html>",
+ "http://orkid.example/": {
+  "status": 200,
+  "final_url": "https://orkid.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Orkid Dental Clinic</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Orkid Dental Clinic</footer></body></html>"
+ },
+ "https://orkid.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Orkid Dental Clinic</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Emel: appointments@orkid.example</p><footer>&copy; 2026 Orkid Dental Clinic</footer></body></html>",
+ "https://melur.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Klinik Gigi Melur</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@melur.example'>hello@melur.example</a></p><footer>&copy; 2026 Klinik Gigi Melur</footer></body></html>",
+ "http://melur.example/": {
+  "status": 200,
+  "final_url": "https://melur.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Klinik Gigi Melur</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@melur.example'>hello@melur.example</a></p><footer>&copy; 2026 Klinik Gigi Melur</footer></body></html>"
+ },
+ "https://melur.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Klinik Gigi Melur</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Klinik Gigi Melur</footer></body></html>",
+ "https://seri.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Seri Dental Centre</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Seri Dental Centre</footer></body></html>",
+ "http://seri.example/": {
+  "status": 200,
+  "final_url": "https://seri.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Seri Dental Centre</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Seri Dental Centre</footer></body></html>"
+ },
+ "https://seri.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Seri Dental Centre</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Emel: appointments@seri.example</p><footer>&copy; 2026 Seri Dental Centre</footer></body></html>",
+ "https://bunga.example/": "<html><body>This domain is for sale. Buy this domain today.</body></html>",
+ "http://bunga.example/": {
+  "status": 200,
+  "final_url": "https://bunga.example/",
+  "body": "<html><body>This domain is for sale. Buy this domain today.</body></html>"
+ },
+ "https://anggerik.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Anggerik Dental</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@anggerik.example'>hello@anggerik.example</a></p><footer>&copy; 2026 Anggerik Dental</footer></body></html>",
+ "http://anggerik.example/": {
+  "status": 200,
+  "final_url": "https://anggerik.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Anggerik Dental</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@anggerik.example'>hello@anggerik.example</a></p><footer>&copy; 2026 Anggerik Dental</footer></body></html>"
+ },
+ "https://anggerik.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Anggerik Dental</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Anggerik Dental</footer></body></html>",
+ "http://delima.example/": {
+  "status": 200,
+  "final_url": "http://delima.example/",
+  "body": "<html><head><title>Delima Dental Surgery</title></head><body><h1>Delima Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Delima Dental Surgery. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://delima.example/hubungi-kami": "<html><head><title>Delima Dental Surgery</title></head><body><h1>Delima Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Emel: appointments@delima.example</p><footer>&copy; 2017 Delima Dental Surgery. Site by info@webstudio.example</footer></body></html>",
+ "https://delima.example/": "<html><head><title>Delima Dental Surgery</title></head><body><h1>Delima Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Delima Dental Surgery. Site by info@webstudio.example</footer></body></html>",
+ "http://kenanga.example/": {
+  "status": 200,
+  "final_url": "http://kenanga.example/",
+  "body": "<html><head><title>Kenanga Dental</title></head><body><h1>Kenanga Dental</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email: <a href='mailto:hello@kenanga.example'>hello@kenanga.example</a></p><footer>&copy; 2017 Kenanga Dental. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://kenanga.example/hubungi-kami": "<html><head><title>Kenanga Dental</title></head><body><h1>Kenanga Dental</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Kenanga Dental. Site by info@webstudio.example</footer></body></html>",
+ "https://kenanga.example/": "<html><head><title>Kenanga Dental</title></head><body><h1>Kenanga Dental</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email: <a href='mailto:hello@kenanga.example'>hello@kenanga.example</a></p><footer>&copy; 2017 Kenanga Dental. Site by info@webstudio.example</footer></body></html>",
+ "http://cempaka.example/": {
+  "status": 200,
+  "final_url": "http://cempaka.example/",
+  "body": "<html><head><title>Cempaka Dental Clinic</title></head><body><h1>Cempaka Dental Clinic</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Cempaka Dental Clinic. Site by info@webstudio.example</footer></body></html>"
+ },
+ "http://cempaka.example/hubungi-kami": "<html><head><title>Cempaka Dental Clinic</title></head><body><h1>Cempaka Dental Clinic</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Emel: appointments@cempaka.example</p><footer>&copy; 2017 Cempaka Dental Clinic. Site by info@webstudio.example</footer></body></html>",
+ "https://dahlia.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Dahlia Dental Care</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Dahlia Dental Care</footer></body></html>",
+ "http://dahlia.example/": {
+  "status": 200,
+  "final_url": "https://dahlia.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Dahlia Dental Care</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Dahlia Dental Care</footer></body></html>"
+ },
+ "https://dahlia.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Dahlia Dental Care</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Emel: appointments@dahlia.example</p><footer>&copy; 2026 Dahlia Dental Care</footer></body></html>",
+ "https://lama.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Lama Dental (closed)</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@lama.example'>hello@lama.example</a></p><footer>&copy; 2026 Lama Dental (closed)</footer></body></html>",
+ "http://lama.example/": {
+  "status": 200,
+  "final_url": "https://lama.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Lama Dental (closed)</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@lama.example'>hello@lama.example</a></p><footer>&copy; 2026 Lama Dental (closed)</footer></body></html>"
+ },
+ "https://lama.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Lama Dental (closed)</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Lama Dental (closed)</footer></body></html>",
+ "http://kemboja.example/": {
+  "status": 200,
+  "final_url": "http://kemboja.example/",
+  "body": "<html><head><title>Kemboja Dental Surgery</title></head><body><h1>Kemboja Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email us: kemboja.clinic@gmail.com</p><footer>&copy; 2017 Kemboja Dental Surgery. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://kemboja.example/hubungi-kami": "<html><head><title>Kemboja Dental Surgery</title></head><body><h1>Kemboja Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Kemboja Dental Surgery. Site by info@webstudio.example</footer></body></html>",
+ "https://kemboja.example/": "<html><head><title>Kemboja Dental Surgery</title></head><body><h1>Kemboja Dental Surgery</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email us: kemboja.clinic@gmail.com</p><footer>&copy; 2017 Kemboja Dental Surgery. Site by info@webstudio.example</footer></body></html>",
+ "http://glow.example/": {
+  "status": 200,
+  "final_url": "http://glow.example/",
+  "body": "<html><head><title>Glow Aesthetic Cheras</title></head><body><h1>Glow Aesthetic Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Glow Aesthetic Cheras. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://glow.example/hubungi-kami": "<html><head><title>Glow Aesthetic Cheras</title></head><body><h1>Glow Aesthetic Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Emel: appointments@glow.example</p><footer>&copy; 2017 Glow Aesthetic Cheras. Site by info@webstudio.example</footer></body></html>",
+ "https://glow.example/": "<html><head><title>Glow Aesthetic Cheras</title></head><body><h1>Glow Aesthetic Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Glow Aesthetic Cheras. Site by info@webstudio.example</footer></body></html>",
+ "https://lumi.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Lumi Skin Clinic</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@lumi.example'>hello@lumi.example</a></p><footer>&copy; 2026 Lumi Skin Clinic</footer></body></html>",
+ "http://lumi.example/": {
+  "status": 200,
+  "final_url": "https://lumi.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Lumi Skin Clinic</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@lumi.example'>hello@lumi.example</a></p><footer>&copy; 2026 Lumi Skin Clinic</footer></body></html>"
+ },
+ "https://lumi.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Lumi Skin Clinic</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Lumi Skin Clinic</footer></body></html>",
+ "https://baiduri.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Baiduri Aesthetics</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@baiduri.example'>hello@baiduri.example</a></p><footer>&copy; 2026 Baiduri Aesthetics</footer></body></html>",
+ "http://baiduri.example/": {
+  "status": 200,
+  "final_url": "https://baiduri.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Baiduri Aesthetics</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@baiduri.example'>hello@baiduri.example</a></p><footer>&copy; 2026 Baiduri Aesthetics</footer></body></html>"
+ },
+ "https://baiduri.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Baiduri Aesthetics</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Baiduri Aesthetics</footer></body></html>",
+ "http://indah.example/": {
+  "status": 200,
+  "final_url": "http://indah.example/",
+  "body": "<html><head><title>Indah Aesthetic Centre</title></head><body><h1>Indah Aesthetic Centre</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email us: indah.clinic@gmail.com</p><footer>&copy; 2017 Indah Aesthetic Centre. Site by info@webstudio.example</footer></body></html>"
+ },
+ "http://indah.example/hubungi-kami": "<html><head><title>Indah Aesthetic Centre</title></head><body><h1>Indah Aesthetic Centre</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Indah Aesthetic Centre. Site by info@webstudio.example</footer></body></html>",
+ "http://sejuk.example/": {
+  "status": 200,
+  "final_url": "http://sejuk.example/",
+  "body": "<html><head><title>Sejuk Aircon Services</title></head><body><h1>Sejuk Aircon Services</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Sejuk Aircon Services. Site by info@webstudio.example</footer></body></html>"
+ },
+ "http://sejuk.example/hubungi-kami": "<html><head><title>Sejuk Aircon Services</title></head><body><h1>Sejuk Aircon Services</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Emel: appointments@sejuk.example</p><footer>&copy; 2017 Sejuk Aircon Services. Site by info@webstudio.example</footer></body></html>",
+ "https://bayu.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Bayu Aircon Repair</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@bayu.example'>hello@bayu.example</a></p><footer>&copy; 2026 Bayu Aircon Repair</footer></body></html>",
+ "http://bayu.example/": {
+  "status": 200,
+  "final_url": "https://bayu.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Bayu Aircon Repair</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@bayu.example'>hello@bayu.example</a></p><footer>&copy; 2026 Bayu Aircon Repair</footer></body></html>"
+ },
+ "https://bayu.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Bayu Aircon Repair</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Bayu Aircon Repair</footer></body></html>",
+ "http://angin.example/": {
+  "status": 200,
+  "final_url": "http://angin.example/",
+  "body": "<html><head><title>Angin Cool Aircon</title></head><body><h1>Angin Cool Aircon</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email: <a href='mailto:hello@angin.example'>hello@angin.example</a></p><footer>&copy; 2017 Angin Cool Aircon. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://angin.example/hubungi-kami": "<html><head><title>Angin Cool Aircon</title></head><body><h1>Angin Cool Aircon</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Angin Cool Aircon. Site by info@webstudio.example</footer></body></html>",
+ "https://angin.example/": "<html><head><title>Angin Cool Aircon</title></head><body><h1>Angin Cool Aircon</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Email: <a href='mailto:hello@angin.example'>hello@angin.example</a></p><footer>&copy; 2017 Angin Cool Aircon. Site by info@webstudio.example</footer></body></html>",
+ "http://salju.example/": {
+  "status": 200,
+  "final_url": "http://salju.example/",
+  "body": "<html><head><title>Salju Aircon Works</title></head><body><h1>Salju Aircon Works</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Salju Aircon Works. Site by info@webstudio.example</footer></body></html>"
+ },
+ "http://salju.example/hubungi-kami": "<html><head><title>Salju Aircon Works</title></head><body><h1>Salju Aircon Works</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>sales@salju.example</p><footer>&copy; 2017 Salju Aircon Works. Site by info@webstudio.example</footer></body></html>",
+ "http://kuat.example/": {
+  "status": 200,
+  "final_url": "http://kuat.example/",
+  "body": "<html><head><title>Kuat Fitness Cheras</title></head><body><h1>Kuat Fitness Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Kuat Fitness Cheras. Site by info@webstudio.example</footer></body></html>"
+ },
+ "https://kuat.example/hubungi-kami": "<html><head><title>Kuat Fitness Cheras</title></head><body><h1>Kuat Fitness Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><p>Emel: appointments@kuat.example</p><footer>&copy; 2017 Kuat Fitness Cheras. Site by info@webstudio.example</footer></body></html>",
+ "https://kuat.example/": "<html><head><title>Kuat Fitness Cheras</title></head><body><h1>Kuat Fitness Cheras</h1><a href='/hubungi-kami'>Hubungi Kami</a> <a href='https://webstudio.example/'>Web by Studio</a><footer>&copy; 2017 Kuat Fitness Cheras. Site by info@webstudio.example</footer></body></html>",
+ "https://tenaga.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Tenaga Gym</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@tenaga.example'>hello@tenaga.example</a></p><footer>&copy; 2026 Tenaga Gym</footer></body></html>",
+ "http://tenaga.example/": {
+  "status": 200,
+  "final_url": "https://tenaga.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Tenaga Gym</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Email: <a href='mailto:hello@tenaga.example'>hello@tenaga.example</a></p><footer>&copy; 2026 Tenaga Gym</footer></body></html>"
+ },
+ "https://tenaga.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Tenaga Gym</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Tenaga Gym</footer></body></html>",
+ "https://cergas.example/": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Cergas 24 Gym</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Cergas 24 Gym</footer></body></html>",
+ "http://cergas.example/": {
+  "status": 200,
+  "final_url": "https://cergas.example/",
+  "body": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Cergas 24 Gym</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><footer>&copy; 2026 Cergas 24 Gym</footer></body></html>"
+ },
+ "https://cergas.example/contact": "<!doctype html><html><head><meta name='viewport' content='width=device-width'></head><body><h1>Cergas 24 Gym</h1><a href='https://wa.me/60391000000'>WhatsApp</a><a href='/contact'>Contact</a><a href='/book'>Book an appointment</a><p>Emel: appointments@cergas.example</p><footer>&copy; 2026 Cergas 24 Gym</footer></body></html>"
+}

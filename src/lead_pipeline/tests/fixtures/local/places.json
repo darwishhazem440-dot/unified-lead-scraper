@@ -1,0 +1,519 @@
+[
+ {
+  "request": {
+   "textQuery": "dental clinic in Cheras",
+   "pageToken": null
+  },
+  "response": {
+   "places": [
+    {
+     "id": "ChIJfixture0001",
+     "displayName": {
+      "text": "Klinik Pergigian Senyum",
+      "languageCode": "en"
+     },
+     "formattedAddress": "1 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000001",
+     "nationalPhoneNumber": "03-9100 0001",
+     "rating": 3.6,
+     "userRatingCount": 41,
+     "websiteUri": "http://senyum.example/"
+    },
+    {
+     "id": "ChIJfixture0002",
+     "displayName": {
+      "text": "Gigiku Dental Cheras",
+      "languageCode": "en"
+     },
+     "formattedAddress": "2 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000002",
+     "nationalPhoneNumber": "03-9100 0002",
+     "rating": 3.9,
+     "userRatingCount": 22,
+     "websiteUri": "https://gigiku.example/"
+    },
+    {
+     "id": "ChIJfixture0003",
+     "displayName": {
+      "text": "Mutiara Dental Surgery",
+      "languageCode": "en"
+     },
+     "formattedAddress": "3 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000003",
+     "nationalPhoneNumber": "03-9100 0003",
+     "rating": 4.1,
+     "userRatingCount": 35,
+     "websiteUri": "https://mutiara.example/"
+    },
+    {
+     "id": "ChIJfixture0004",
+     "displayName": {
+      "text": "Permata Dental Care",
+      "languageCode": "en"
+     },
+     "formattedAddress": "4 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000004",
+     "nationalPhoneNumber": "03-9100 0004",
+     "rating": 4.0,
+     "userRatingCount": 12,
+     "websiteUri": "http://permata.example/"
+    },
+    {
+     "id": "ChIJfixture0005",
+     "displayName": {
+      "text": "Cahaya Dental",
+      "languageCode": "en"
+     },
+     "formattedAddress": "5 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000005",
+     "nationalPhoneNumber": "03-9100 0005",
+     "rating": 4.2,
+     "userRatingCount": 58,
+     "websiteUri": "https://cahaya.example/"
+    },
+    {
+     "id": "ChIJfixture0006",
+     "displayName": {
+      "text": "Tulip Dental Studio",
+      "languageCode": "en"
+     },
+     "formattedAddress": "6 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000006",
+     "nationalPhoneNumber": "03-9100 0006",
+     "rating": 3.4,
+     "userRatingCount": 9,
+     "websiteUri": "http://tulip.example/"
+    },
+    {
+     "id": "ChIJfixture0007",
+     "displayName": {
+      "text": "Orkid Dental Clinic",
+      "languageCode": "en"
+     },
+     "formattedAddress": "7 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000007",
+     "nationalPhoneNumber": "03-9100 0007",
+     "rating": 4.4,
+     "userRatingCount": 18,
+     "websiteUri": "https://orkid.example/"
+    },
+    {
+     "id": "ChIJfixture0008",
+     "displayName": {
+      "text": "Klinik Gigi Melur",
+      "languageCode": "en"
+     },
+     "formattedAddress": "8 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000008",
+     "nationalPhoneNumber": "03-9100 0008",
+     "rating": 4.6,
+     "userRatingCount": 7,
+     "websiteUri": "https://melur.example/"
+    },
+    {
+     "id": "ChIJfixture0009",
+     "displayName": {
+      "text": "Seri Dental Centre",
+      "languageCode": "en"
+     },
+     "formattedAddress": "9 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000009",
+     "nationalPhoneNumber": "03-9100 0009",
+     "rating": 3.8,
+     "userRatingCount": 140,
+     "websiteUri": "https://seri.example/"
+    },
+    {
+     "id": "ChIJfixture0010",
+     "displayName": {
+      "text": "Bunga Raya Dental",
+      "languageCode": "en"
+     },
+     "formattedAddress": "10 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000010",
+     "nationalPhoneNumber": "03-9100 0010",
+     "rating": 4.5,
+     "userRatingCount": 25,
+     "websiteUri": "https://bunga.example/"
+    },
+    {
+     "id": "ChIJfixture0011",
+     "displayName": {
+      "text": "Anggerik Dental",
+      "languageCode": "en"
+     },
+     "formattedAddress": "11 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000011",
+     "nationalPhoneNumber": "03-9100 0011",
+     "rating": 4.9,
+     "userRatingCount": 512,
+     "websiteUri": "https://anggerik.example/"
+    },
+    {
+     "id": "ChIJfixture0012",
+     "displayName": {
+      "text": "Delima Dental Surgery",
+      "languageCode": "en"
+     },
+     "formattedAddress": "12 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000012",
+     "nationalPhoneNumber": "03-9100 0012",
+     "rating": 2.9,
+     "userRatingCount": 31,
+     "websiteUri": "https://delima.example/"
+    }
+   ],
+   "nextPageToken": "dental-page-2"
+  }
+ },
+ {
+  "request": {
+   "textQuery": "dental clinic in Cheras",
+   "pageToken": "dental-page-2"
+  },
+  "response": {
+   "places": [
+    {
+     "id": "ChIJfixture0013",
+     "displayName": {
+      "text": "Kenanga Dental",
+      "languageCode": "en"
+     },
+     "formattedAddress": "13 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000013",
+     "nationalPhoneNumber": "03-9100 0013",
+     "rating": 4.0,
+     "userRatingCount": 44,
+     "websiteUri": "https://kenanga.example/"
+    },
+    {
+     "id": "ChIJfixture0014",
+     "displayName": {
+      "text": "Cempaka Dental Clinic",
+      "languageCode": "en"
+     },
+     "formattedAddress": "14 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000014",
+     "nationalPhoneNumber": "03-9100 0014",
+     "rating": 3.7,
+     "userRatingCount": 15,
+     "websiteUri": "http://cempaka.example/"
+    },
+    {
+     "id": "ChIJfixture0015",
+     "displayName": {
+      "text": "Dahlia Dental Care",
+      "languageCode": "en"
+     },
+     "formattedAddress": "15 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000015",
+     "nationalPhoneNumber": "03-9100 0015",
+     "rating": 4.8,
+     "userRatingCount": 380,
+     "websiteUri": "https://dahlia.example/"
+    },
+    {
+     "id": "ChIJfixture0016",
+     "displayName": {
+      "text": "Klinik Gigi Raya",
+      "languageCode": "en"
+     },
+     "formattedAddress": "16 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000016",
+     "nationalPhoneNumber": "03-9100 0016"
+    },
+    {
+     "id": "ChIJfixture0017",
+     "displayName": {
+      "text": "Teratai Dental",
+      "languageCode": "en"
+     },
+     "formattedAddress": "17 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000017",
+     "nationalPhoneNumber": "03-9100 0017",
+     "rating": 4.1,
+     "userRatingCount": 20,
+     "websiteUri": "https://www.facebook.com/terataiclinic"
+    },
+    {
+     "id": "ChIJfixture0018",
+     "displayName": {
+      "text": "Lama Dental (closed)",
+      "languageCode": "en"
+     },
+     "formattedAddress": "18 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "CLOSED_PERMANENTLY",
+     "googleMapsUri": "https://maps.google.com/?cid=1000018",
+     "nationalPhoneNumber": "03-9100 0018",
+     "rating": 3.0,
+     "userRatingCount": 10,
+     "websiteUri": "https://lama.example/"
+    },
+    {
+     "id": "ChIJfixture0019",
+     "displayName": {
+      "text": "Kemboja Dental Surgery",
+      "languageCode": "en"
+     },
+     "formattedAddress": "19 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000019",
+     "nationalPhoneNumber": "03-9100 0019",
+     "rating": 4.2,
+     "userRatingCount": 39,
+     "websiteUri": "https://kemboja.example/"
+    }
+   ]
+  }
+ },
+ {
+  "request": {
+   "textQuery": "aesthetic clinic in Cheras",
+   "pageToken": null
+  },
+  "response": {
+   "places": [
+    {
+     "id": "ChIJfixture0020",
+     "displayName": {
+      "text": "Glow Aesthetic Cheras",
+      "languageCode": "en"
+     },
+     "formattedAddress": "20 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000020",
+     "nationalPhoneNumber": "03-9100 0020",
+     "rating": 3.8,
+     "userRatingCount": 27,
+     "websiteUri": "https://glow.example/"
+    },
+    {
+     "id": "ChIJfixture0021",
+     "displayName": {
+      "text": "Lumi Skin Clinic",
+      "languageCode": "en"
+     },
+     "formattedAddress": "21 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000021",
+     "nationalPhoneNumber": "03-9100 0021",
+     "rating": 4.9,
+     "userRatingCount": 870,
+     "websiteUri": "https://lumi.example/"
+    },
+    {
+     "id": "ChIJfixture0022",
+     "displayName": {
+      "text": "Baiduri Aesthetics",
+      "languageCode": "en"
+     },
+     "formattedAddress": "22 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000022",
+     "nationalPhoneNumber": "03-9100 0022",
+     "rating": 4.1,
+     "userRatingCount": 14,
+     "websiteUri": "https://baiduri.example/"
+    },
+    {
+     "id": "ChIJfixture0023",
+     "displayName": {
+      "text": "Rona Beauty Clinic",
+      "languageCode": "en"
+     },
+     "formattedAddress": "23 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000023",
+     "nationalPhoneNumber": "03-9100 0023",
+     "rating": 4.0,
+     "userRatingCount": 33,
+     "websiteUri": "https://www.facebook.com/ronaclinic"
+    },
+    {
+     "id": "ChIJfixture0024",
+     "displayName": {
+      "text": "Indah Aesthetic Centre",
+      "languageCode": "en"
+     },
+     "formattedAddress": "24 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000024",
+     "nationalPhoneNumber": "03-9100 0024",
+     "rating": 3.5,
+     "userRatingCount": 19,
+     "websiteUri": "http://indah.example/"
+    }
+   ]
+  }
+ },
+ {
+  "request": {
+   "textQuery": "aircon service in Cheras",
+   "pageToken": null
+  },
+  "response": {
+   "places": [
+    {
+     "id": "ChIJfixture0025",
+     "displayName": {
+      "text": "Sejuk Aircon Services",
+      "languageCode": "en"
+     },
+     "formattedAddress": "25 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000025",
+     "nationalPhoneNumber": "03-9100 0025",
+     "rating": 3.9,
+     "userRatingCount": 11,
+     "websiteUri": "http://sejuk.example/"
+    },
+    {
+     "id": "ChIJfixture0026",
+     "displayName": {
+      "text": "Dingin Aircon Cheras",
+      "languageCode": "en"
+     },
+     "formattedAddress": "26 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000026",
+     "nationalPhoneNumber": "03-9100 0026",
+     "rating": 4.7,
+     "userRatingCount": 15
+    },
+    {
+     "id": "ChIJfixture0027",
+     "displayName": {
+      "text": "Bayu Aircon Repair",
+      "languageCode": "en"
+     },
+     "formattedAddress": "27 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000027",
+     "nationalPhoneNumber": "03-9100 0027",
+     "rating": 4.8,
+     "userRatingCount": 260,
+     "websiteUri": "https://bayu.example/"
+    },
+    {
+     "id": "ChIJfixture0028",
+     "displayName": {
+      "text": "Angin Cool Aircon",
+      "languageCode": "en"
+     },
+     "formattedAddress": "28 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000028",
+     "nationalPhoneNumber": "03-9100 0028",
+     "rating": 4.1,
+     "userRatingCount": 8,
+     "websiteUri": "https://angin.example/"
+    }
+   ]
+  }
+ },
+ {
+  "request": {
+   "textQuery": "aircon repair in Cheras",
+   "pageToken": null
+  },
+  "response": {
+   "places": [
+    {
+     "id": "ChIJfixture0025",
+     "displayName": {
+      "text": "Sejuk Aircon Services",
+      "languageCode": "en"
+     },
+     "formattedAddress": "25 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000025",
+     "nationalPhoneNumber": "03-9100 0025",
+     "rating": 3.9,
+     "userRatingCount": 11,
+     "websiteUri": "http://sejuk.example/"
+    },
+    {
+     "id": "ChIJfixture9001",
+     "displayName": {
+      "text": "Salju Aircon Works"
+     },
+     "rating": 3.8,
+     "userRatingCount": 6,
+     "websiteUri": "http://salju.example/",
+     "nationalPhoneNumber": "012-345 9001",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=9009001"
+    }
+   ]
+  }
+ },
+ {
+  "request": {
+   "textQuery": "gym in Cheras",
+   "pageToken": null
+  },
+  "response": {
+   "places": [
+    {
+     "id": "ChIJfixture0029",
+     "displayName": {
+      "text": "Kuat Fitness Cheras",
+      "languageCode": "en"
+     },
+     "formattedAddress": "29 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000029",
+     "nationalPhoneNumber": "03-9100 0029",
+     "rating": 3.7,
+     "userRatingCount": 64,
+     "websiteUri": "https://kuat.example/"
+    },
+    {
+     "id": "ChIJfixture0030",
+     "displayName": {
+      "text": "Tenaga Gym",
+      "languageCode": "en"
+     },
+     "formattedAddress": "30 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000030",
+     "nationalPhoneNumber": "03-9100 0030",
+     "rating": 4.6,
+     "userRatingCount": 1210,
+     "websiteUri": "https://tenaga.example/"
+    },
+    {
+     "id": "ChIJfixture0031",
+     "displayName": {
+      "text": "Cergas 24 Gym",
+      "languageCode": "en"
+     },
+     "formattedAddress": "31 Jalan Fixture, Taman Connaught, 56000 Cheras, Kuala Lumpur",
+     "businessStatus": "OPERATIONAL",
+     "googleMapsUri": "https://maps.google.com/?cid=1000031",
+     "nationalPhoneNumber": "03-9100 0031",
+     "rating": 4.0,
+     "userRatingCount": 45,
+     "websiteUri": "https://cergas.example/"
+    }
+   ]
+  }
+ }
+]

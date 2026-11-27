@@ -1,0 +1,291 @@
+{
+  "name": "Apollo 30-Min Lead Batch & Live Sheet Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "*/30 * * * *"
+            }
+          ]
+        }
+      },
+      "id": "node-schedule-30m",
+      "name": "Schedule Every 30 Min",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "command": "\"%LEARNING_PYTHON_EXE%\" -I \"%LEARNING_REPO_ROOT%\\automations\\apollo-n8n\\apollo_batch_runner.py\" --mode dry-run --batch-size 30 --n8n-zero-exit"
+      },
+      "id": "node-exec-apollo",
+      "name": "Run Apollo Batch Pull",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "onError": "continueRegularOutput",
+      "position": [
+        480,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.first().json || {};\nconst rawStdout = String(item.stdout || '').trim();\nconst rawError = item.error && typeof item.error === 'object' ? (item.error.message || JSON.stringify(item.error)) : String(item.error || '');\nconst exitCode = Number(item.exitCode ?? (rawError ? 1 : 0));\n\nconst lines = rawStdout ? rawStdout.split(/\\r?\\n/).filter((l) => l.trim().length > 0) : [];\nconst candidateLine = lines.length > 0 ? lines[lines.length - 1] : '';\n\nlet parsed = null;\ntry {\n  if (candidateLine) {\n    const obj = JSON.parse(candidateLine);\n    if (obj && typeof obj === 'object' && !Array.isArray(obj)) {\n      parsed = obj;\n    }\n  }\n} catch (_err) {\n  parsed = null;\n}\n\nif (!parsed) {\n  return [{\n    json: {\n      ok: false,\n      status: 'PARSE_ERROR',\n      mode: 'unknown',\n      run_id: 0,\n      appended_count: 0,\n      duplicates_skipped: 0,\n      total_unique_leads: 0,\n      last_run_at_myt: '',\n      error_code: 'INVALID_RUNNER_OUTPUT',\n      note: String(item.stderr || rawError || 'Runner produced empty or non-JSON stdout').slice(0, 200)\n    }\n  }];\n}\n\nconst status = String(parsed.status || 'ERROR').slice(0, 64);\nconst ok = exitCode === 0 && status === 'OK';\nreturn [{\n  json: {\n    ok: ok,\n    status: status,\n    mode: String(parsed.mode || 'dry-run').slice(0, 32),\n    run_id: Number(parsed.run_id || 0),\n    appended_count: Number(parsed.appended_count || 0),\n    duplicates_skipped: Number(parsed.duplicates_skipped || 0),\n    total_unique_leads: Number(parsed.total_unique_leads || 0),\n    last_run_at_myt: String(parsed.last_run_at_myt || '').slice(0, 40),\n    error_code: String(parsed.error_code || (ok ? '' : 'NONZERO_EXIT')).slice(0, 64),\n    note: String(parsed.note || rawError || '').slice(0, 240)\n  }\n}];"
+      },
+      "id": "node-parse-receipt",
+      "name": "Parse Runner Receipt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        740,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-ok-true",
+              "leftValue": "={{ $json.ok }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true"
+              }
+            },
+            {
+              "id": "cond-status-ok",
+              "leftValue": "={{ $json.status }}",
+              "rightValue": "OK",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "node-if-success",
+      "name": "Batch Pull Succeeded?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1000,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-appended-gt-zero",
+              "leftValue": "={{ $json.appended_count }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "node-if-appended",
+      "name": "New Leads Appended?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1220,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "assign-pipeline-synced",
+              "name": "pipeline_state",
+              "value": "SYNCED",
+              "type": "string"
+            },
+            {
+              "id": "assign-sheet-updated",
+              "name": "sheet_updated",
+              "value": true,
+              "type": "boolean"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "node-log-sync",
+      "name": "Log Sheet Sync & Live Status",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1480,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "assign-pipeline-paused",
+              "name": "pipeline_state",
+              "value": "NO_NEW_LEADS_PAUSED",
+              "type": "string"
+            },
+            {
+              "id": "assign-sheet-paused",
+              "name": "sheet_updated",
+              "value": false,
+              "type": "boolean"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "node-skip-idle",
+      "name": "Skip Idle Sheet Rewrite",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1480,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "assign-pipeline-alert",
+              "name": "pipeline_state",
+              "value": "ATTENTION_REQUIRED",
+              "type": "string"
+            },
+            {
+              "id": "assign-sheet-unchanged",
+              "name": "sheet_updated",
+              "value": false,
+              "type": "boolean"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "node-log-blocked",
+      "name": "Log Blocked / Alert Status",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1220,
+        380
+      ]
+    }
+  ],
+  "connections": {
+    "Schedule Every 30 Min": {
+      "main": [
+        [
+          {
+            "node": "Run Apollo Batch Pull",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Apollo Batch Pull": {
+      "main": [
+        [
+          {
+            "node": "Parse Runner Receipt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Runner Receipt": {
+      "main": [
+        [
+          {
+            "node": "Batch Pull Succeeded?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Batch Pull Succeeded?": {
+      "main": [
+        [
+          {
+            "node": "New Leads Appended?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log Blocked / Alert Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "New Leads Appended?": {
+      "main": [
+        [
+          {
+            "node": "Log Sheet Sync & Live Status",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Skip Idle Sheet Rewrite",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

@@ -1,0 +1,26 @@
+# Secrets, environment, and local data (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.lock
+state.json
+live_status.json
+live_status.html
+
+# Generated outputs and spreadsheets
+data/
+*.xlsx
+*.csv
+!src/lead_pipeline/tests/fixtures/*.csv
+
+# Binaries and Python artifacts
+*.exe
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/

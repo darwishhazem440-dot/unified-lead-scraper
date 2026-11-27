@@ -1,0 +1,23 @@
+[project]
+name = "unified-lead-scraper"
+version = "1.0.0"
+description = "Unified multi-lane web and B2B lead scraper suite with DNS-MX verification, CDP collectors, and agent extraction skills."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = [
+    "src/lead_pipeline/tests",
+    "src/harvesters/tests",
+    "src/apollo_batch",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.bandit]
+exclude_dirs = ["tests", "src/lead_pipeline/tests", "src/harvesters/tests"]
+skips = ["B101"]
